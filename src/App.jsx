@@ -5,7 +5,6 @@ import FetchYogaData from './Components/FetchYogaData';
 function App() {
   return (
  <>
- {/* <FetchData/> */}
  <FetchYogaData/>
  </>
   )
